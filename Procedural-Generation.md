@@ -1,0 +1,1 @@
+Within pre alpha, procedural generation is quite simple. Select the fence gate from the main menu and then the emerald and a dungeon will randomly be generated based on the rooms you have saved. Procedural generation is still in its very early phases so use it carefully!
