@@ -16,6 +16,9 @@ Rooms are what a dungeon layout is made of, every dungeon is made of rooms that 
 
 To start designing a room you first of all need the room structure. Design this any way you want however be aware if you make rooms of sizes that vary too much they will likely overlap. For starters I have built a simple structure here. Note that a room can have any number of doors from 1 to 4.
 
+Also an important thing to know, once you finish designing the room then the area you have selected will be set to air, so make sure you design the room away from important structures (preferably in the air)
+
+
 ![RoomImage](https://cdn.discordapp.com/attachments/528585203690504192/729491147914870794/unknown.png)
 
 Once you have a structure built you need to enter design mode, to do this do the command /tdungeon (or /td) and click the door that says create blueprint. After you do this you need to hold a white music disc (record 9) and make a region selection of the room. To anyone not familiar with world edit this involves left clicking at one corner and right clicking the opposite corner to make an area selection. 
